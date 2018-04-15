@@ -1,0 +1,12 @@
+## 0 (ErrorException)
+This exception code only appears in the exception caused by a PHP error.
+## 100 (RuntimeException)
+This exception is thrown when Curl connector cannot download resources from web.
+## 101 (RuntimeException)
+This exception is thrown when Curl connector send POST request failed.
+## 103 (RuntimeException)
+This exception is thrown when the variable is not an array.
+## 104 (RuntimeException)
+This exception is thrown when the variable is not an integer.
+## 105 (RuntimeException)
+This exception is thrown when PHP cannot create a folder.
