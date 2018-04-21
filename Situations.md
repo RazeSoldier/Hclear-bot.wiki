@@ -1,29 +1,30 @@
 Hclear-bot can handle the following situations:
-## Scenario 1
-### Scenario 1.1
-#### Error wikitext
+## multiple-unclosed-formatting-tags lint errors
+### Scenario 1
+#### Scenario 1.1
+##### Error wikitext
 ```html
 <s>test<s>
 ```
-#### Fixed wikitext
+##### Fixed wikitext
 ```html
 <s>test</s>
 ```
-### Scenario 1.2
-#### Error wikitext
+#### Scenario 1.2
+##### Error wikitext
 ```html
 <s>test
 ```
-#### Fixed wikitext
+##### Fixed wikitext
 ```html
 <s>test</s>
 ```
-### Scenario 1.3
-#### Error wikitext
+#### Scenario 1.3
+##### Error wikitext
 ```html
 <s>test<s>foo<s>
 ```
-#### Fixed wikitext
+##### Fixed wikitext
 ```html
 <s>testfoo</s>
 ```
