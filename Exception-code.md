@@ -10,3 +10,5 @@ This exception is thrown when the variable is not an array.
 This exception is thrown when the variable is not an integer.
 ## 105 (RuntimeException)
 This exception is thrown when PHP cannot create a folder.
+## 200 (UnexpectedValueException)
+This exception is thrown when type a invalid wiki abbreviation.
