@@ -12,5 +12,7 @@ This exception is thrown when the variable is not an integer.
 This exception is thrown when PHP cannot create a folder.
 ## 106 (RuntimeException)
 This exception is thrown when the file already exists.
+## 107 (RuntimeException)
+This exception is thrown when PHP write failed.
 ## 200 (UnexpectedValueException)
 This exception is thrown when type a invalid wiki abbreviation.
