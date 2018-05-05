@@ -18,5 +18,9 @@ This exception is thrown when PHP write failed.
 This exception is thrown when the value is out of range.
 ## 111 (DomainException)
 This exception is thrown when the value is not an integer number.
+## 112 (DomainException)
+This exception is thrown when the value is not an integer or an array.
+## 113 (DomainException)
+This exception is thrown when the array is not one-dimensional.
 ## 200 (UnexpectedValueException)
 This exception is thrown when type a invalid wiki abbreviation.
