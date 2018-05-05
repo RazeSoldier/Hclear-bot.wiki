@@ -15,7 +15,7 @@ This exception is thrown when the file already exists.
 ## 107 (RuntimeException)
 This exception is thrown when PHP write failed.
 ## 110 (DomainException)
-This exception is thrown when the value is not between 1 and 6.
+This exception is thrown when the value is out of range.
 ## 111 (DomainException)
 This exception is thrown when the value is not an integer number.
 ## 200 (UnexpectedValueException)
