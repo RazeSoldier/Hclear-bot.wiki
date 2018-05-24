@@ -1,5 +1,9 @@
 ## 0 (ErrorException)
 This exception code only appears in the exception caused by a PHP error.
+## 1 (RuntimeException)
+This exception is thrown when caused an unknow error.
+## 10 (LogicException)
+This exception is thrown when pass a non-allow value to a function.
 ## 100 (RuntimeException)
 This exception is thrown when Curl connector cannot download resources from web.
 ## 101 (RuntimeException)
